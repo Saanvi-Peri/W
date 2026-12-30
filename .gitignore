@@ -1,0 +1,10 @@
+# SSH keys & secrets
+id_ed25519*
+id_rsa*
+*.pem
+*.key
+.env
+.env.*
+
+# macOS
+.DS_Store
